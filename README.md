@@ -4,7 +4,7 @@
 
 | Instruction | Description | Syntax | OPCode | FUNCT |
 | ------------|:-----------:|:------:|:------:|:-----:|
-| [ADD](https://github.com/thiagoiulli/AOC_nRISC/edit/master/README.md#arithmetic-instructions-add-slt-cmp-mov) | Sum Rt and Rs, the value is stored at $1 | ADD Rs, Rt | 000 | 0 |
+| [ADD](#arithmetic-instructions-add-slt-cmp-mov) | Sum Rt and Rs, the value is stored at $1 | ADD Rs, Rt | 000 | 0 |
 | SLT | Compare Rs and Rt. If Rs is less than Rt, sets $1 to 1. Else, sets to 0 | SLT Rs, Rt | 000 | 1 |
 | CMP | Compare Rs and Rt. If Rs is equal Rt, sets $1 to 1. Else, sets to 0 | CMP Rs, Rt | 001 | 0 |
 | MOV | Move content from Rs to Rd | MOV Rd, Rs | 001 | 1 |
