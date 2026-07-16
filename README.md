@@ -1,5 +1,7 @@
 # nRISC 8bit
 
+This is an 8 bit nRISC CPU based on MIPS. I've developed this project and although it works it's not a perfect CPU with many limitations that I pretent to improve later. The code loaded in the instructions memory is an algorithm that gets the higher value in an array and save it to one block of the data memory.
+
 ## Registers of the CPU
 
 The CPU have 4 register in total. Represented with `$0`, `$1`, `$2` and `$3`.
